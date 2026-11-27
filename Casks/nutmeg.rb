@@ -4,10 +4,10 @@ cask "nutmeg" do
 
   url "https://github.com/okan13/nutmeg/releases/download/v#{version}/Nutmeg-#{version}.dmg"
   name "Nutmeg"
-  desc "Menu bar squirrel that watches memory and disk, explains slowdowns and cleans up safely"
+  desc "Menu bar squirrel that watches memory and disk and cleans up safely"
   homepage "https://github.com/okan13/nutmeg"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Nutmeg.app"
   binary "#{appdir}/Nutmeg.app/Contents/Resources/nutmeg"
