@@ -2,10 +2,10 @@ cask "nutmeg" do
   version "0.4.0"
   sha256 "bd836cc842fdde56f6d9b2c6e3b828a9e19e5e006b704bfdc635051234f7da37"
 
-  url "https://github.com/okan13/nutmeg/releases/download/v#{version}/Nutmeg-#{version}.dmg"
+  url "https://github.com/muhammedokanalageyik/nutmeg/releases/download/v#{version}/Nutmeg-#{version}.dmg"
   name "Nutmeg"
   desc "Menu bar squirrel that watches memory and disk and cleans up safely"
-  homepage "https://github.com/okan13/nutmeg"
+  homepage "https://github.com/muhammedokanalageyik/nutmeg"
 
   depends_on macos: :sonoma
 
